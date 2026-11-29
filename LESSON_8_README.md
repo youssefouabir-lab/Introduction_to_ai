@@ -35,3 +35,7 @@ Install the required Python libraries:
 
 ```bash
 pip install numpy pandas matplotlib seaborn scikit-learn
+
+## How to Run
+
+Open and run [`LESSON_8_ASSIGNMENT.ipynb`](https://github.com/youssefoudbir-lab/Introduction_to_ai/blob/main/LESSON_8_ASSIGNMENT.ipynb) in **Google Colab** (using the **Open in Colab** badge at the top of the notebook) 
