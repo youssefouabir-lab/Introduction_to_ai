@@ -16,7 +16,7 @@ An end-to-end sentiment classification workflow built in Python for [Lesson 10 A
 
 ## Repository Structure
 - [`Lesson_10_Assignment.ipynb`](https://github.com/youssefouabir-lab/Introduction_to_ai/blob/main/Lesson_10_Assignment.ipynb) — Complete notebook containing dataset loading/upload logic, preprocessing, feature engineering, model training, fine-tuning, and evaluation.
-- `bank_reviews3[1].csv` — Bank review dataset (loaded locally or via Google Colab file upload prompt).
+- `bank_reviews3[1].csv` — Bank review dataset .
 
 ## Setup & Usage
 1. Install dependencies:
