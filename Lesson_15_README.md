@@ -1,6 +1,6 @@
-Loan Default Prediction
+**Loan Default Prediction**
 
-Assignment 15: predicting which bank borrowers are likely to default on their loans, explaining the model, and checking it for fairness.
+predicting which bank borrowers are likely to default on their loans, explaining the model, and checking it for fairness.
 
 What's in this repo
 File	What it is
